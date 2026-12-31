@@ -1,4 +1,4 @@
-// pages/EventsPage.tsx
+﻿// pages/EventsPage.tsx
 
 import React, { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom'; // Import createPortal
