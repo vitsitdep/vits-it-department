@@ -29,12 +29,6 @@ const events: EventItem[] = [
     link:
       "https://drive.google.com/file/d/1CFpyDJLZJ1LsSCYXvdKssYWoTHjyq1_D/view?usp=sharing",
   },
-  {
-    text: "CRT Classes for IV Years is scheduled in JUNE",
-  },
-  {
-    text: "CRT Classes for III Years is scheduled in JULY",
-  },
 ];
 
 const Index = () => {
