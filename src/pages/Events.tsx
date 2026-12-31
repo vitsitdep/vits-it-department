@@ -29,7 +29,7 @@ const events: EventsData = {
         {
             title: 'Department Day 2027',
             date: 'January 2027',
-            type: 'Department event',
+            type: 'Department Day 2027',
             participants: 'II, III & IV year students',
             organisedby: 'Department of IT',
         },
